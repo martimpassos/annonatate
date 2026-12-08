@@ -1,0 +1,249 @@
+---
+added: '2026-12-08 12:43:37.826347'
+thumbnail: https://iiif.imaginerio.org/iiif/32483408/full/max/0/default.jpg
+title:
+- none:
+  - "O Pa\xE7o de S\xE3o Crist\xF3v\xE3o"
+user: Martim Passos
+
+---
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://martimpassos.github.io/annonatate/manifests/iiif/32483408/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "none": [
+      "O Pa\u00e7o de S\u00e3o Crist\u00f3v\u00e3o"
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Document ID"
+        ],
+        "pt-BR": [
+          "Identificador"
+        ]
+      },
+      "value": {
+        "none": [
+          "007A5P4F03-013"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator"
+        ],
+        "pt-BR": [
+          "Criador"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q63109123\">Camillo Vedani</a>"
+        ],
+        "pt-BR": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q63109123\">Camillo Vedani</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Date"
+        ],
+        "pt-BR": [
+          "Data"
+        ]
+      },
+      "value": {
+        "none": [
+          "circa 1865"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Type"
+        ],
+        "pt-BR": [
+          "Tipo"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q125191\">Photograph</a>"
+        ],
+        "pt-BR": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q125191\">Fotografia</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Material"
+        ],
+        "pt-BR": [
+          "Material"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q580807\">Albumen Print</a>"
+        ],
+        "pt-BR": [
+          "<a class=\"uri-value-link\" target=\"_blank\" href=\"https://wikidata.org/wiki/Q580807\">Impress\u00e3o em papel albuminado</a>"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "en": [
+      "A quinta foi constru\u00edda no s\u00e9culo XVIII pelo negociante portugu\u00eas Elias Ant\u00f4nio Lopes, num terreno elevado e com exuberante vegeta\u00e7\u00e3o. Foi dada de presente a D. Jo\u00e3o VI quando este chegou ao Brasil, sendo a casa assim transformada em resid\u00eancia real. A partir de 1892 o pal\u00e1cio virou Museu Real (quando o museu foi transferido do Campo de Santana para a Quinta da Boa Vista) e, em 1922, tornou-se Museu Nacional."
+    ],
+    "pt-BR": [
+      "A quinta foi constru\u00edda no s\u00e9culo XVIII pelo negociante portugu\u00eas Elias Ant\u00f4nio Lopes, num terreno elevado e com exuberante vegeta\u00e7\u00e3o. Foi dada de presente a D. Jo\u00e3o VI quando este chegou ao Brasil, sendo a casa assim transformada em resid\u00eancia real. A partir de 1892 o pal\u00e1cio virou Museu Real (quando o museu foi transferido do Campo de Santana para a Quinta da Boa Vista) e, em 1922, tornou-se Museu Nacional."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ],
+      "pt-BR": [
+        "Atribui\u00e7\u00e3o"
+      ]
+    },
+    "value": {
+      "en": [
+        "Instituto Moreira Salles. Hosted by imagineRio."
+      ],
+      "pt-BR": [
+        "Instituto Moreira Salles. Hospedado por imagineRio."
+      ]
+    }
+  },
+  "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "provider": [
+    {
+      "id": "https://imaginerio.org/",
+      "type": "Agent",
+      "label": {
+        "none": [
+          "imagineRio"
+        ]
+      },
+      "logo": [
+        {
+          "id": "https://forum.imaginerio.org/uploads/default/original/1X/8c4f71106b4c8191ffdcafb4edeedb6f6f58b482.png",
+          "type": "Image",
+          "height": 164,
+          "width": 708,
+          "format": "image/png"
+        }
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://www.imaginerio.org/map#35103808",
+      "type": "Text",
+      "label": {
+        "none": [
+          "imagineRio"
+        ]
+      },
+      "format": "text/html"
+    },
+    {
+      "id": "https://www.wikidata.org/wiki/Q115047732",
+      "type": "Text",
+      "label": {
+        "none": [
+          "Wikidata"
+        ]
+      },
+      "format": "text/html"
+    },
+    {
+      "id": "https://iiif.imaginerio.org/iiif/32483408/full/max/0/default.jpg",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Download image"
+        ],
+        "pt-BR": [
+          "Baixar imagem"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "thumbnail": [
+    {
+      "id": "https://iiif.imaginerio.org/iiif/32483408/full/558,418/0/default.jpg",
+      "type": "Image",
+      "height": 418,
+      "width": 558,
+      "format": "image/jpeg"
+    }
+  ],
+  "homepage": [
+    {
+      "id": "http://acervos.ims.com.br/portals/#/detailpage/7011",
+      "type": "Text",
+      "label": {
+        "none": [
+          "Instituto Moreira Salles"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://iiif.imaginerio.org/iiif/32483408/canvas/1",
+      "type": "Canvas",
+      "label": {
+        "none": [
+          "32483408"
+        ]
+      },
+      "height": 6698,
+      "width": 8943,
+      "items": [
+        {
+          "id": "https://iiif.imaginerio.org/iiif/32483408/annotation-page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif.imaginerio.org/iiif/32483408/annotation/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif.imaginerio.org/iiif/32483408/full/max/0/default.jpg",
+                "type": "Image",
+                "height": 6698,
+                "width": 8943,
+                "service": [
+                  {
+                    "id": "https://iiif.imaginerio.org/iiif/32483408",
+                    "type": "ImageService3",
+                    "profile": "level0"
+                  }
+                ],
+                "format": "image/jpeg"
+              },
+              "target": "https://iiif.imaginerio.org/iiif/32483408/canvas/1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
