@@ -1,9 +1,32 @@
 images:
-- ''
-manifests:
-- https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-02/manifest.json
-- https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-04/manifest.json
-- https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-05/manifest.json
-- https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-09/manifest.json
-- https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio4-05/manifest.json
+- iiif: true
+  thumbnail: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-02/full/max/0/default.jpg
+  title:
+  - pt-BR:
+    - Ilha da Boa Viagem
+  url: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-02/manifest.json
+- iiif: true
+  thumbnail: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-04/full/max/0/default.jpg
+  title:
+  - pt-BR:
+    - Bairro do Flamengo visto do Morro Nova Cintra
+  url: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-04/manifest.json
+- iiif: true
+  thumbnail: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-05/full/max/0/default.jpg
+  title:
+  - pt-BR:
+    - "Rua Direita, atual rua Primeiro de Mar\xE7o"
+  url: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-05/manifest.json
+- iiif: true
+  thumbnail: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-09/full/max/0/default.jpg
+  title:
+  - pt-BR:
+    - "Passeio P\xFAblico"
+  url: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio3-09/manifest.json
+- iiif: true
+  thumbnail: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio4-05/full/max/0/default.jpg
+  title:
+  - pt-BR:
+    - Imprensa Nacional
+  url: https://imaginerio-images.s3.us-east-1.amazonaws.com/iiif/0071824cxrio4-05/manifest.json
 settings: {}
